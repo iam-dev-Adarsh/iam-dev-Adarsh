@@ -35,9 +35,9 @@ Measured on an RTX 3050 Ti (4 GB laptop GPU), Qwen2.5-3B-Instruct Q4_K_M, 20 pro
 
 ## Open source contributions
 
-- **[mcpx](https://github.com/rohitgollarahalli/mcpx)**: MCP security gateway. One merged PR (server health handling), one open (scan context cost).
-- **[Rust-GPU / VulkanShaderExamples](https://github.com/rust-gpu/VulkanShaderExamples)**: restoring missing Tier 2 initialization values.
-- **[Meshery](https://github.com/meshery/meshery)**: pull request open.
+- **[mcpx](https://github.com/rohitgollarahalli/mcpx)**: MCP security gateway. Merged PR #366 (add `-validate` flag to check config and exit), PR #369 open (scan context cost).
+- **[Rust-GPU / VulkanShaderExamples](https://github.com/rust-gpu/VulkanShaderExamples)**: refreshing shaders to current rust-gpu and adding a GPU benchmark harness (PR #10 open).
+- **[Meshery](https://github.com/meshery/meshery)**: workspace design visibility filter (PR #25907 open).
 
 ## How I work
 
