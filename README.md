@@ -4,13 +4,15 @@
 
 I build AI infrastructure in the open: Rust, CUDA, and measured numbers. I started in November 2026 and I ship in small, tested steps.
 
-[Portfolio](https://iam-dev-Adarsh.github.io/portfolio/) · [Email](mailto:iamvoid03@gmail.com)
+[Portfolio](https://iam-dev-Adarsh.github.io/portfolio/) · [Live demo](https://iam-dev-adarsh--velox-serve-serve.us-east.modal.run) · [Email](mailto:iamvoid03@gmail.com)
 
 ---
 
 ## Featured: velox-serve
 
 A Rust inference server with CUDA-graph speculative decoding, an OpenAI-compatible API, per-tenant auth and rate limits, and a Next.js dashboard.
+
+**Live demo:** [iam-dev-adarsh--velox-serve-serve.us-east.modal.run](https://iam-dev-adarsh--velox-serve-serve.us-east.modal.run). Send a prompt from the panel on my [portfolio](https://iam-dev-Adarsh.github.io/portfolio/), or call it with curl. The first request can take about 27 s to load the model.
 
 Measured on an RTX 3050 Ti (4 GB laptop GPU), Qwen2.5-3B-Instruct Q4_K_M, 20 prompts:
 
@@ -24,7 +26,7 @@ Measured on an RTX 3050 Ti (4 GB laptop GPU), Qwen2.5-3B-Instruct Q4_K_M, 20 pro
 - **16 of 16** concurrent requests finished coherently on the same 4 GB card.
 - KV block pool returned to 0 blocks in use after every run, including cancelled streams.
 
-11 engine tests | 27 server tests | [Good first issues open](https://github.com/iam-dev-Adarsh/velox-serve/issues)
+11 engine tests | 29 server tests | [v0.1.0 release](https://github.com/iam-dev-Adarsh/velox-serve/releases/tag/v0.1.0) | [Good first issues open](https://github.com/iam-dev-Adarsh/velox-serve/issues)
 
 ## What else I have built
 
@@ -35,9 +37,9 @@ Measured on an RTX 3050 Ti (4 GB laptop GPU), Qwen2.5-3B-Instruct Q4_K_M, 20 pro
 
 ## Open source contributions
 
-- **[mcpx](https://github.com/rohitgollarahalli/mcpx)**: MCP security gateway. Merged PR #366 (add `-validate` flag to check config and exit), PR #369 open (scan context cost).
-- **[Rust-GPU / VulkanShaderExamples](https://github.com/rust-gpu/VulkanShaderExamples)**: refreshing shaders to current rust-gpu and adding a GPU benchmark harness (PR #10 open).
-- **[Meshery](https://github.com/meshery/meshery)**: workspace design visibility filter (PR #25907 open).
+- **[mcpx](https://github.com/rohitgollarahalli/mcpx)**: MCP security gateway. Merged PR #366 (add `-validate` flag to check config and exit) and PR #369 (report the context cost of tool definitions in `mcpx scan`).
+- **[Rust-GPU / VulkanShaderExamples](https://github.com/rust-gpu/VulkanShaderExamples)**: refreshing shaders to current rust-gpu and adding a GPU benchmark harness (PR #10 reviewed).
+- **[Meshery](https://github.com/meshery/meshery)**: workspace design visibility filter, with regression tests (PR #25907 in review).
 
 ## How I work
 
