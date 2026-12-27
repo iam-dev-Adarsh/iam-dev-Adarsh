@@ -4,7 +4,7 @@
 
 I build AI infrastructure in the open: Rust, CUDA, and measured numbers. I started in November 2026 and I ship in small, tested steps.
 
-[Portfolio](https://iam-dev-Adarsh.github.io/portfolio/) · [Live demo](https://iam-dev-adarsh--velox-serve-serve.us-east.modal.run) · [Email](mailto:iamvoid03@gmail.com)
+[Portfolio](https://iam-dev-Adarsh.github.io/portfolio/) · [Live demo](https://iam-dev-Adarsh.github.io/portfolio/) · [Email](mailto:iamvoid03@gmail.com)
 
 ---
 
@@ -12,7 +12,7 @@ I build AI infrastructure in the open: Rust, CUDA, and measured numbers. I start
 
 A Rust inference server with CUDA-graph speculative decoding, an OpenAI-compatible API, per-tenant auth and rate limits, and a Next.js dashboard.
 
-**Live demo:** [iam-dev-adarsh--velox-serve-serve.us-east.modal.run](https://iam-dev-adarsh--velox-serve-serve.us-east.modal.run). Send a prompt from the panel on my [portfolio](https://iam-dev-Adarsh.github.io/portfolio/), or call it with curl. The first request can take about 27 s to load the model.
+**Live demo:** open [my portfolio](https://iam-dev-Adarsh.github.io/portfolio/) and type a prompt in the demo panel. It streams from a real T4 GPU. The first request can take about 27 s to load the model. The endpoint is OpenAI-compatible; the chat page shows the exact curl command.
 
 Measured on an RTX 3050 Ti (4 GB laptop GPU), Qwen2.5-3B-Instruct Q4_K_M, 20 prompts:
 
