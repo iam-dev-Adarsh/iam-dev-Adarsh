@@ -32,7 +32,6 @@ Measured on an RTX 3050 Ti (4 GB laptop GPU), Qwen2.5-3B-Instruct Q4_K_M, 20 pro
 
 - **[ai-engineering-capstones](https://github.com/iam-dev-Adarsh/ai-engineering-capstones)**: a GPT trained from scratch, LoRA fine-tuning, a FastAPI model gateway, hybrid RAG search, a bounded SQLite agent. All with pytest and CI.
 - **[The-first-principle](https://github.com/iam-dev-Adarsh/The-first-principle)**: 17 machine learning models rebuilt from math, with derivations, code and captured outputs.
-- **[quant-engineering-capstones](https://github.com/iam-dev-Adarsh/quant-engineering-capstones)**: Kelly sizing Monte Carlo, market betas, volatility forecasts, checked by simulation.
 - **[wrong-answers](https://github.com/iam-dev-Adarsh/wrong-answers)**: a public archive of cases where a language model stated something false as fact.
 
 ## Open source contributions
